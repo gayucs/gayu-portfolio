@@ -1,0 +1,557 @@
+/* =======================
+   GLOBAL STYLES
+======================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+body {
+    background: #ffffff;
+    color: #333;
+    scroll-behavior: smooth;
+}
+
+section {
+    padding: 100px 10%;
+}
+
+h2 {
+    font-size: 2.4rem;
+    margin-bottom: 30px;
+    color: #222;
+}
+
+.sub-title {
+    margin-top: 50px;
+    font-size: 1.8rem;
+    color: #222;
+}
+
+/* =======================
+   HEADER
+======================= */
+header {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    background: #fff;
+    box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    z-index: 1000;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 10%;
+}
+
+/* LOGO CONTAINER */
+.logo {
+    display: flex;
+    align-items: center;
+}
+
+/* PURPLE NAME LOGO */
+.purple-name {
+    font-size: 1.6rem;
+    font-weight: 700;
+    color: purple;
+    letter-spacing: 1px;
+    line-height: 1;
+}
+
+/* NAV LINKS */
+.nav-links {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    position: relative;
+}
+
+/* Underline hover */
+.nav-links a::after {
+    content: "";
+    position: absolute;
+    width: 0;
+    height: 2px;
+    background: purple;
+    left: 0;
+    bottom: -6px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover::after {
+    width: 100%;
+}
+
+.btn-resume {
+    background: purple;
+    color: #fff !important;
+    padding: 6px 15px;
+    border-radius: 6px;
+}
+
+/* =======================
+   HOME
+======================= */
+.home {
+    height: 100vh;
+    padding-top: 120px;
+    background: linear-gradient(to right, #ffffff, #f4e9ff);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.home-content {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.home-img img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    object-fit: cover;
+    box-shadow: 0 18px 35px rgba(128,0,128,0.35);
+}
+
+/* Letter-by-letter wave */
+#wave-text span {
+    display: inline-block;
+    font-size: 3rem;
+    font-weight: 700;
+    color: purple;
+    text-shadow: 0 6px 18px rgba(128,0,128,0.5);
+    animation: wave 1.8s infinite ease-in-out;
+}
+
+@keyframes wave {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+    100% { transform: translateY(0); }
+}
+
+/* Typing role */
+#typing-role {
+    margin-top: 15px;
+    font-size: 1.6rem;
+    color: #555;
+    border-right: 2px solid purple;
+    padding-right: 6px;
+    width: fit-content;
+}
+
+/* =======================
+   ABOUT
+======================= */
+.about-content {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.about-content img {
+    width: 200px;
+    border-radius: 16px;
+}
+
+.about-info {
+    list-style: none;
+    margin-top: 20px;
+}
+
+.about-info li {
+    margin-bottom: 10px;
+}
+
+/* =======================
+   EDUCATION
+======================= */
+.education-list {
+    margin-top: 20px;
+}
+
+.edu-item {
+    margin: 12px 0;
+    font-size: 1.05rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.edu-item span {
+    font-weight: 600;
+}
+
+.edu-item:hover {
+    color: purple;
+    text-decoration: underline;
+}
+
+/* =======================
+   SKILLS (GLASS GRID)
+======================= */
+.skills-grid {
+    margin-top: 25px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 22px;
+}
+
+.skill-card {
+    background: rgba(255, 255, 255, 0.35);
+    backdrop-filter: blur(12px);
+    border-radius: 16px;
+    padding: 22px;
+    text-align: center;
+    border: 1px solid rgba(128, 0, 128, 0.25);
+    transition: 0.4s ease;
+}
+
+.skill-card:hover {
+    transform: translateY(-14px) scale(1.05);
+    box-shadow: 0 18px 35px rgba(128,0,128,0.45);
+    border-color: purple;
+}
+
+.skill-card img {
+    width: 46px;
+    margin-bottom: 8px;
+}
+
+/* =======================
+   SERVICES
+======================= */
+.service-card {
+    background: #ffffff; /* changed to white */
+    padding: 35px;
+    border-radius: 18px;
+    text-align: center;
+    transition: 0.3s;
+    color: purple; /* text color inside card */
+}
+
+.service-grid {
+    display: flex;
+    gap: 25px;
+    justify-content: center; /* center cards horizontally */
+    flex-wrap: nowrap; /* prevents wrapping to next line */
+}
+
+.service-grid {
+    display: flex;
+    gap: 25px;
+    overflow-x: auto;
+    padding-bottom: 10px; /* optional for scroll spacing */
+}
+
+.service-card {
+    flex: 0 0 300px; /* fixed width for each card */
+}
+
+
+.service-card b {
+    display: block;
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+    color: purple; /* bold title also purple */
+}
+
+.service-card p {
+    color: purple; /* paragraph text purple */
+}
+
+.service-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(128,0,128,0.2); /* optional hover shadow */
+}
+
+/* =======================
+   PROJECTS
+======================= */
+#projects {
+    padding: 100px 10%;
+}
+
+.project-grid {
+    display: flex;
+    gap: 25px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.project-icon {
+    display: flex;
+    justify-content: center; /* center horizontally */
+    align-items: center;     /* center vertically if needed */
+    margin-top: 20px;
+    margin-bottom: 15px;
+}
+
+.project-icon img {
+    width: 40px;  /* icon size */
+    height: 40px;
+}
+
+
+.project-card {
+    background: #fff;
+    border-radius: 18px;
+    box-shadow: 0 12px 25px rgba(128,0,128,0.15);
+    overflow: hidden;
+    max-width: 320px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.project-card:hover {
+    transform: translateY(-10px) scale(1.03);
+    box-shadow: 0 20px 40px rgba(128,0,128,0.25);
+}
+
+.project-img img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.project-info {
+    padding: 20px;
+    text-align: center;
+}
+
+.project-info h3 {
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.project-info p {
+    font-size: 0.95rem;
+    color: #555;
+    margin-bottom: 15px;
+}
+
+.btn-view {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 6px;
+    background: purple;
+    color: #fff;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+.btn-view:hover {
+    background: #a020f0;
+}
+
+/* CONTACT INFO CARDS */
+.contact-info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+
+.contact-card {
+    background: #fff;
+    padding: 25px 20px;
+    border-radius: 15px;
+    text-align: center;
+    box-shadow: 0 10px 20px rgba(128,0,128,0.1);
+    transition: transform 0.3s, box-shadow 0.3s;
+    width: 220px;
+}
+
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 35px rgba(128,0,128,0.2);
+}
+
+.contact-icon {
+    font-size: 2rem;
+    color: purple;
+    margin-bottom: 10px;
+}
+
+.contact-card p,
+.contact-card a {
+  max-width: 100%;
+  display: block;
+  word-break: break-all;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+
+.contact-card a {
+  font-size: 0.9rem;
+}
+
+.contact-card {
+  flex-shrink: 0;
+}
+
+/* CONTACT FORM */
+.contact-form-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: #f4e9ff;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 12px 30px rgba(128,0,128,0.15);
+}
+
+.contact-form-container input,
+.contact-form-container textarea {
+    width: 100%;
+    padding: 12px 15px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 1rem;
+}
+
+.contact-form-container button {
+    background: purple;
+    color: #fff;
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.contact-form-container button:hover {
+    background: #a020f0;
+}
+
+.form-notification {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background: #4CAF50;
+  color: #fff;
+  padding: 15px 20px;
+  border-radius: 8px;
+  font-size: 14px;
+  opacity: 0;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+  z-index: 999;
+}
+
+.form-notification.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+
+/* Show popup */
+.form-notification.show {
+    display: block;
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* =======================
+   FOOTER
+======================= */
+footer {
+    background: #111;
+    color: #eee;
+    padding: 50px 10%;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 35px;
+}
+
+footer h3 {
+    margin-bottom: 15px;
+}
+
+footer a {
+    color: #ccc;
+    text-decoration: none;
+}
+
+footer a:hover {
+    color: purple;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer ul li {
+    margin-bottom: 8px;
+}
+
+footer p {
+    font-size: 0.95rem;
+}
+
+footer .copyright {
+    margin-top: 30px;
+    text-align: center;
+    color: #aaa;
+    font-size: 0.85rem;
+}
+
+@media (max-width: 768px) {
+
+  section {
+    padding: 80px 5%;
+  }
+
+  nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .service-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .home h1 span {
+    font-size: 2.2rem;
+  }
+
+  #typing-role {
+    font-size: 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-card {
+    width: 100%;
+  }
+}
