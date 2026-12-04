@@ -16,15 +16,20 @@
 <nav>
   <div class="logo">
     <span class="logo-text purple-name">GAYATHRI</span>
-</div>
+  </div>
 
-<ul class="nav-links">
-<li><a href="#home">Home</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#services">Services</a></li>
-<li><a href="#contact">Contact</a></li>
-<li><a href="Gresume.pdf" class="btn-resume" download>Resume</a></li>
-</ul>
+  <button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-navigation">
+    <span></span><span></span><span></span>
+  </button>
+
+  <ul class="nav-links" id="main-navigation">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#about">About</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#projects">Projects</a></li>
+    <li><a href="#contact">Contact</a></li>
+    <li><a href="Gresume.pdf" class="btn-resume" download>Resume</a></li>
+  </ul>
 </nav>
 </header>
 
@@ -153,58 +158,67 @@ and visually engaging graphics that elevate brands and drive results.
 </div>
 </section>
 
+<!-- FREELANCING AVAILABILITY -->
+<section class="freelance-banner" aria-label="Freelance availability">
+  <div class="freelance-content">
+    <p>I'm available for freelancing</p>
+    <h2>Let's work together on your next project</h2>
+    <a href="#contact" class="freelance-btn">Hire Me</a>
+  </div>
+</section>
+
 <!-- CONTACT -->
 <section id="contact">
-<h2>Contact</h2>
+  <h2>Contact Me</h2>
 
-<div class="contact-info-grid">
-  <!-- Location with Google Maps link -->
-  <div class="contact-card">
-    <a href="https://www.google.com/maps/search/no.17,+East+Street,+Old+Saram,+Puducherry/@11.9417022,79.8119896,17z/data=!3m1!4b1?entry=ttu&g_ep=EgoyMDI1MTIwOS4wIKXMDSoASAFQAw%3D%3D" target="_blank" class="contact-link">
-      <div class="contact-icon">📍</div>
-      <h3>Location</h3>
-      <p>Puducherry, India</p>
-    </a>
+  <div class="contact-layout">
+    <div class="contact-info-grid">
+      <div class="contact-card">
+        <a href="https://www.google.com/maps/search/no.17,+East+Street,+Old+Saram,+Puducherry" target="_blank" rel="noopener" class="contact-link">
+          <div class="contact-icon">📍</div>
+          <h3>Address</h3>
+          <p>Puducherry, India</p>
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <a href="tel:+917708891929" class="contact-link">
+          <div class="contact-icon">📞</div>
+          <h3>Phone</h3>
+          <p>+91 7708891929</p>
+        </a>
+      </div>
+
+      <div class="contact-card">
+        <a href="mailto:gayathrigovindaraj758@gmail.com" class="contact-link">
+          <div class="contact-icon">✉️</div>
+          <h3>Email</h3>
+          <p>gayathrigovindaraj758@gmail.com</p>
+        </a>
+      </div>
+    </div>
+
+    <div class="contact-form-container">
+      <form id="contact-form">
+        <input type="text" name="from_name" placeholder="Your Name" required>
+        <input type="email" name="from_email" placeholder="Your Email" required>
+        <input type="text" name="subject" placeholder="Subject">
+        <textarea name="message" placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+      </form>
+    </div>
   </div>
 
-<div class="contact-card">
-  <div class="contact-icon">✉️</div>
-  <h3>Email</h3>
-  <p>
-    <a href="mailto:gayathrigovindaraj758@gmail.com">
-      gayathrigovindaraj758@gmail.com
-    </a>
-  </p>
-</div>
-
-  <div class="contact-card">
-    <div class="contact-icon">📞</div>
-    <h3>Phone</h3>
-    <p>+91 7708891929</p>
-  </div>
-</div>
-
-<div class="contact-form-container">
- <form id="contact-form">
-  <input type="text" name="from_name" placeholder="Your Name" required>
-  <input type="email" name="from_email" placeholder="Your Email" required>
-  <textarea name="message" placeholder="Your Message" required></textarea>
-  <button type="submit">Send Message</button>
-</form>
-</div>
-
-<div id="form-notification" class="form-notification">
+  <div id="form-notification" class="form-notification">
     <p>✅ Your message has been sent successfully!</p>
-</div>
+  </div>
 
-
-<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
-<script type="text/javascript">
-   (function(){
-      emailjs.init("q5jJIHHJiJaV9gNwT"); // Replace with your Public Key
-   })();
-</script>
-
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@3/dist/email.min.js"></script>
+  <script type="text/javascript">
+    (function () {
+      emailjs.init("q5jJIHHJiJaV9gNwT");
+    })();
+  </script>
 </section>
 
 
@@ -237,8 +251,7 @@ and visually engaging graphics that elevate brands and drive results.</p>
 </div>
 
 <p class="copyright">
-© 2025 Gayathri G | All Rights Reserved
-</p>
+Copyright ©2026 All rights reserved |  Gayathri G</p>
 </footer>
 
 <script src="js/index.js"></script>
